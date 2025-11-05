@@ -35,12 +35,12 @@ export default function Projects() {
   ];
 
   return (
-    <section id="projects" className="relative py-32 px-4 sm:px-6 lg:px-8 bg-[#0a0a0a] overflow-hidden">
+    <section id="projects" className="relative py-32 px-4 sm:px-6 lg:px-8 bg-gray-100 dark:bg-[#0a0a0a] overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(168,85,247,0.1),transparent_50%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:64px_64px]" />
       
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10 max-w-[1320px] mx-auto">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -134,9 +134,9 @@ export default function Projects() {
                   {/* View Project Link */}
                   <a
                     href="#"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:bg-clip-text group-hover:from-white group-hover:to-gray-400 transition-all"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-white group-hover:text-transparent group-hover:bg-linear-to-r group-hover:bg-clip-text group-hover:from-white group-hover:to-gray-400 transition-all"
                   >
-                    <span>View Project</span>
+                    <span>{t.projects.viewProject}</span>
                     <ArrowUpRight className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                   </a>
                 </div>
@@ -153,8 +153,8 @@ export default function Projects() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-16"
         >
-          <div className="inline-flex items-center gap-2 px-6 py-3 bg-white/5 border border-white/10 rounded-full">
-            <span className="text-gray-400 text-sm">More amazing projects coming soon</span>
+          <div className="inline-flex items-center gap-2 px-6 py-3 bg-white/5 dark:bg-white/5 border border-white/10 dark:border-white/10 rounded-full">
+            <span className="text-gray-600 dark:text-gray-400 text-sm">{t.projects.moreProjectsComing}</span>
             <span className="text-2xl">🚀</span>
           </div>
         </motion.div>

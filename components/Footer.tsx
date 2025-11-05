@@ -36,10 +36,10 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#0a0a0a] border-t border-white/10 overflow-hidden">
+    <footer className="relative bg-gray-100 dark:bg-[#0a0a0a] border-t border-gray-300 dark:border-white/10 overflow-hidden">
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:64px_64px] opacity-50" />
       
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div className="relative container px-6 sm:px-8 lg:px-12 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

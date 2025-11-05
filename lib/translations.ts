@@ -20,6 +20,9 @@ export interface Translation {
     description: string;
     downloadCV: string;
     contactMe: string;
+    availableForWork: string;
+    viewProjects: string;
+    followMe: string;
   };
   about: {
     title: string;
@@ -29,6 +32,15 @@ export interface Translation {
     location: string;
     experience: string;
     yearsExperience: string;
+    getToKnowMe: string;
+    myStory: string;
+    currentWork: string;
+    hobbies: string;
+    whatDrivesMe: string;
+    cleanCode: string;
+    passionateDev: string;
+    coffeeEnthusiast: string;
+    techStackTitle: string;
   };
   skills: {
     title: string;
@@ -36,6 +48,8 @@ export interface Translation {
     frontend: string;
     styling: string;
     other: string;
+    yearsOfExperience: string;
+    buildingModernApps: string;
   };
   experience: {
     title: string;
@@ -45,6 +59,8 @@ export interface Translation {
     position: string;
     duration: string;
     responsibilities: string[];
+    journeyContinues: string;
+    journeyDescription: string;
   };
   projects: {
     title: string;
@@ -52,6 +68,7 @@ export interface Translation {
     viewProject: string;
     viewCode: string;
     comingSoon: string;
+    moreProjectsComing: string;
   };
   contact: {
     title: string;
@@ -64,6 +81,13 @@ export interface Translation {
     success: string;
     error: string;
     getInTouch: string;
+    availableForWork: string;
+    acceptingProjects: string;
+    namePlaceholder: string;
+    emailPlaceholder: string;
+    messagePlaceholder: string;
+    responseTime: string;
+    successMessage: string;
   };
   auth: {
     login: string;
@@ -123,6 +147,9 @@ export const translations: Record<Language, Translation> = {
       description: "Men chiroyli va foydali veb-ilovalar yaratishni yoqtiraman. Hozirda IT Projects kompaniyasida ishlayman va Python tilini o'rganmoqdaman. React, Next.js, TypeScript va boshqa zamonaviy texnologiyalar bilan ishlashni yaxshi ko'raman.",
       downloadCV: 'CV yuklash',
       contactMe: "Bog'lanish",
+      availableForWork: "Ish uchun tayyorman",
+      viewProjects: "Loyihalarni ko'rish",
+      followMe: "Meni kuzatib boring:",
     },
     about: {
       title: 'Men haqimda',
@@ -132,6 +159,15 @@ export const translations: Record<Language, Translation> = {
       location: 'Joylashuv',
       experience: 'Tajriba',
       yearsExperience: '3+ yil',
+      getToKnowMe: "Tanishing",
+      myStory: "Mening hikoyam",
+      currentWork: "Hozirda IT-Projects kompaniyasida ishlayapman, bu yerda React, Next.js va TypeScript yordamida zamonaviy veb-ilovalar yarataman. Men intuitiv foydalanuvchi interfeyslarini yaratishni va murakkab muammolarni toza, saqlash oson kod bilan yechishni yaxshi ko'raman.",
+      hobbies: "Dasturlash bilan band bo'lmaganimda, yangi texnologiyalarni o'rganish, ochiq manbali loyihalarga hissa qo'shish yoki Python tilini o'rganish bilan shug'ullanaman.",
+      whatDrivesMe: "Meni nima harakatga keltiradi",
+      cleanCode: "Toza kod tarafdori",
+      passionateDev: "Ishtiyoqli dasturchi",
+      coffeeEnthusiast: "Kofe ishqibozi",
+      techStackTitle: "Men ishlatiladigan texnologiyalar",
     },
     skills: {
       title: "Ko'nikmalar",
@@ -139,6 +175,8 @@ export const translations: Record<Language, Translation> = {
       frontend: 'Frontend',
       styling: 'Styling',
       other: 'Boshqalar',
+      yearsOfExperience: 'Yillik tajriba',
+      buildingModernApps: 'Zamonaviy veb-ilovalar yaratish',
     },
     experience: {
       title: 'Ish tajribasi',
@@ -153,6 +191,8 @@ export const translations: Record<Language, Translation> = {
         'TypeScript va Tailwind CSS bilan ishlash',
         'Jamoa bilan birgalikda loyihalarni muvaffaqiyatli amalga oshirish',
       ],
+      journeyContinues: 'Yo\'l davom etmoqda',
+      journeyDescription: 'Har doim o\'rganaman, o\'saman va ajoyib narsalar yaratamanman 🚀',
     },
     projects: {
       title: 'Loyihalar',
@@ -160,6 +200,7 @@ export const translations: Record<Language, Translation> = {
       viewProject: "Loyihani ko'rish",
       viewCode: "Kodni ko'rish",
       comingSoon: 'Tez orada...',
+      moreProjectsComing: 'Ko\'proq ajoyib loyihalar tez orada 🚀',
     },
     contact: {
       title: 'Aloqa',
@@ -172,6 +213,13 @@ export const translations: Record<Language, Translation> = {
       success: "Xabar muvaffaqiyatli jo'natildi!",
       error: "Xatolik yuz berdi. Iltimos qaytadan urinib ko'ring.",
       getInTouch: "Men bilan bog'laning",
+      availableForWork: "Ish uchun tayyorman",
+      acceptingProjects: "Hozirda yangi loyihalar va hamkorliklar qabul qilaman",
+      namePlaceholder: "Ismingiz",
+      emailPlaceholder: "sizning@email.com",
+      messagePlaceholder: "Loyihangiz haqida gapirib bering...",
+      responseTime: "24 soat ichida javob beraman",
+      successMessage: "✅ Xabaringiz qabul qilindi! Tez orada javob beraman.",
     },
     auth: {
       login: 'Kirish',
@@ -229,6 +277,9 @@ export const translations: Record<Language, Translation> = {
       description: 'Я люблю создавать красивые и полезные веб-приложения. В настоящее время работаю в IT Projects Company и изучаю Python. Люблю работать с React, Next.js, TypeScript и другими современными технологиями.',
       downloadCV: 'Скачать резюме',
       contactMe: 'Связаться',
+      availableForWork: "Готов к работе",
+      viewProjects: "Посмотреть проекты",
+      followMe: "Подписывайтесь на меня:",
     },
     about: {
       title: 'Обо мне',
@@ -238,6 +289,15 @@ export const translations: Record<Language, Translation> = {
       location: 'Местоположение',
       experience: 'Опыт',
       yearsExperience: '3+ года',
+      getToKnowMe: "Познакомьтесь со мной",
+      myStory: "Моя история",
+      currentWork: "В настоящее время работаю в компании IT-Projects, где создаю современные веб-приложения с использованием React, Next.js и TypeScript. Мне нравится создавать интуитивно понятные пользовательские интерфейсы и решать сложные задачи чистым, легко поддерживаемым кодом.",
+      hobbies: "Когда я не программирую, вы можете найти меня за изучением новых технологий, внесением вклада в проекты с открытым исходным кодом или изучением Python для расширения моих навыков.",
+      whatDrivesMe: "Что меня мотивирует",
+      cleanCode: "Сторонник чистого кода",
+      passionateDev: "Увлеченный разработчик",
+      coffeeEnthusiast: "Кофеман",
+      techStackTitle: "Технологии, с которыми я работаю",
     },
     skills: {
       title: 'Навыки',
@@ -245,6 +305,8 @@ export const translations: Record<Language, Translation> = {
       frontend: 'Фронтенд',
       styling: 'Стилизация',
       other: 'Другое',
+      yearsOfExperience: 'Лет опыта',
+      buildingModernApps: 'Создание современных веб-приложений',
     },
     experience: {
       title: 'Опыт работы',
@@ -259,6 +321,8 @@ export const translations: Record<Language, Translation> = {
         'Работа с TypeScript и Tailwind CSS',
         'Успешная реализация проектов в команде',
       ],
+      journeyContinues: 'Путь продолжается',
+      journeyDescription: 'Всегда учусь, всегда расту, всегда создаю удивительные вещи 🚀',
     },
     projects: {
       title: 'Проекты',
@@ -266,6 +330,7 @@ export const translations: Record<Language, Translation> = {
       viewProject: 'Посмотреть проект',
       viewCode: 'Посмотреть код',
       comingSoon: 'Скоро...',
+      moreProjectsComing: 'Больше потрясающих проектов скоро 🚀',
     },
     contact: {
       title: 'Контакты',
@@ -278,6 +343,44 @@ export const translations: Record<Language, Translation> = {
       success: 'Сообщение успешно отправлено!',
       error: 'Произошла ошибка. Пожалуйста, попробуйте снова.',
       getInTouch: 'Свяжитесь со мной',
+      availableForWork: "Готов к работе",
+      acceptingProjects: "В настоящее время принимаю новые проекты и сотрудничество",
+      namePlaceholder: "Ваше имя",
+      emailPlaceholder: "ваш@email.com",
+      messagePlaceholder: "Расскажите о вашем проекте...",
+      responseTime: "Отвечу в течение 24 часов",
+      successMessage: "✅ Ваше сообщение получено! Скоро отвечу.",
+    },
+    auth: {
+      login: 'Войти',
+      register: 'Регистрация',
+      email: 'Email',
+      password: 'Пароль',
+      confirmPassword: 'Подтвердите пароль',
+      name: 'Ваше имя',
+      phone: 'Телефон',
+      loginButton: 'Войти',
+      registerButton: 'Зарегистрироваться',
+      haveAccount: 'Есть аккаунт?',
+      noAccount: 'Нет аккаунта?',
+      loginSuccess: 'Вы успешно вошли!',
+      registerSuccess: 'Вы успешно зарегистрировались!',
+      loginError: 'Неверный email или пароль',
+      registerError: 'Ошибка регистрации',
+    },
+    order: {
+      title: 'Заказать услугу',
+      subtitle: 'Подробно опишите ваш проект',
+      projectName: 'Название проекта',
+      projectType: 'Тип проекта',
+      budget: 'Бюджет',
+      deadline: 'Срок выполнения',
+      description: 'Подробное описание',
+      submit: 'Отправить',
+      submitting: 'Отправка...',
+      success: 'Ваш заказ принят!',
+      error: 'Произошла ошибка',
+      loginRequired: 'Войдите, чтобы сделать заказ',
     },
     footer: {
       rights: 'Все права защищены',
@@ -292,6 +395,10 @@ export const translations: Record<Language, Translation> = {
       experience: 'Experience',
       projects: 'Projects',
       contact: 'Contact',
+      login: 'Login',
+      register: 'Register',
+      logout: 'Logout',
+      orderService: 'Order Service',
     },
     hero: {
       greeting: "Hello, I'm",
@@ -300,6 +407,9 @@ export const translations: Record<Language, Translation> = {
       description: 'I love creating beautiful and functional web applications. Currently working at IT Projects Company and learning Python. I enjoy working with React, Next.js, TypeScript, and other modern technologies.',
       downloadCV: 'Download CV',
       contactMe: 'Contact Me',
+      availableForWork: "Available for work",
+      viewProjects: "View Projects",
+      followMe: "Follow me:",
     },
     about: {
       title: 'About Me',
@@ -309,6 +419,15 @@ export const translations: Record<Language, Translation> = {
       location: 'Location',
       experience: 'Experience',
       yearsExperience: '3+ years',
+      getToKnowMe: "Get To Know Me",
+      myStory: "My Story",
+      currentWork: "Currently working at IT-Projects company, where I build modern web applications using React, Next.js, and TypeScript. I love creating intuitive user interfaces and solving complex problems with clean, maintainable code.",
+      hobbies: "When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or learning Python to expand my skill set.",
+      whatDrivesMe: "What Drives Me",
+      cleanCode: "Clean Code Advocate",
+      passionateDev: "Passionate Developer",
+      coffeeEnthusiast: "Coffee Enthusiast",
+      techStackTitle: "Technologies I Work With",
     },
     skills: {
       title: 'Skills',
@@ -316,6 +435,8 @@ export const translations: Record<Language, Translation> = {
       frontend: 'Frontend',
       styling: 'Styling',
       other: 'Other',
+      yearsOfExperience: 'Years of Experience',
+      buildingModernApps: 'Building modern web applications',
     },
     experience: {
       title: 'Work Experience',
@@ -330,6 +451,8 @@ export const translations: Record<Language, Translation> = {
         'Working with TypeScript and Tailwind CSS',
         'Successfully delivering projects in a team environment',
       ],
+      journeyContinues: 'The Journey Continues',
+      journeyDescription: 'Always learning, always growing, always building amazing things 🚀',
     },
     projects: {
       title: 'Projects',
@@ -337,6 +460,7 @@ export const translations: Record<Language, Translation> = {
       viewProject: 'View Project',
       viewCode: 'View Code',
       comingSoon: 'Coming soon...',
+      moreProjectsComing: 'More amazing projects coming soon 🚀',
     },
     contact: {
       title: 'Contact',
@@ -349,6 +473,44 @@ export const translations: Record<Language, Translation> = {
       success: 'Message sent successfully!',
       error: 'An error occurred. Please try again.',
       getInTouch: 'Get in touch',
+      availableForWork: "Available for Work",
+      acceptingProjects: "Currently accepting new projects and collaborations",
+      namePlaceholder: "Your name",
+      emailPlaceholder: "your@email.com",
+      messagePlaceholder: "Tell me about your project...",
+      responseTime: "I'll get back to you within 24 hours",
+      successMessage: "✅ Your message has been received! I'll get back to you soon.",
+    },
+    auth: {
+      login: 'Login',
+      register: 'Register',
+      email: 'Email',
+      password: 'Password',
+      confirmPassword: 'Confirm Password',
+      name: 'Your Name',
+      phone: 'Phone',
+      loginButton: 'Login',
+      registerButton: 'Register',
+      haveAccount: 'Have an account?',
+      noAccount: "Don't have an account?",
+      loginSuccess: 'Successfully logged in!',
+      registerSuccess: 'Successfully registered!',
+      loginError: 'Invalid email or password',
+      registerError: 'Registration error',
+    },
+    order: {
+      title: 'Order Service',
+      subtitle: 'Describe your project in detail',
+      projectName: 'Project Name',
+      projectType: 'Project Type',
+      budget: 'Budget',
+      deadline: 'Deadline',
+      description: 'Detailed Description',
+      submit: 'Submit',
+      submitting: 'Submitting...',
+      success: 'Your order has been received!',
+      error: 'An error occurred',
+      loginRequired: 'Please login to place an order',
     },
     footer: {
       rights: 'All rights reserved',
@@ -363,6 +525,10 @@ export const translations: Record<Language, Translation> = {
       experience: 'Тажриба',
       projects: 'Лойиҳалар',
       contact: 'Алоқа',
+      login: 'Кириш',
+      register: 'Рўйхатдан ўтиш',
+      logout: 'Чиқиш',
+      orderService: 'Буюртма бериш',
     },
     hero: {
       greeting: 'Салом, мен',
@@ -371,6 +537,9 @@ export const translations: Record<Language, Translation> = {
       description: 'Мен замонавий ва фойдаланувчиларга қулай веб-иловалар яратаман. 3 йиллик тажрибам билан React, Next.js ва TypeScript технологияларида профессионал даражада ишлайман.',
       downloadCV: 'CV юклаш',
       contactMe: 'Боғланиш',
+      availableForWork: "Иш учун тайёрман",
+      viewProjects: "Лойиҳаларни кўриш",
+      followMe: "Мени кузатиб боринг:",
     },
     about: {
       title: 'Мен ҳақимда',
@@ -380,6 +549,15 @@ export const translations: Record<Language, Translation> = {
       location: 'Жойлашув',
       experience: 'Тажриба',
       yearsExperience: '3+ йил',
+      getToKnowMe: "Танишинг",
+      myStory: "Менинг ҳикояым",
+      currentWork: "Ҳозирда IT-Projects компаниясида ишлаяпман, бу ерда React, Next.js ва TypeScript ёрдамида замонавий веб-иловалар яратаман. Мен интуитив фойдаланувчи интерфейсларини яратишни ва мураккаб муаммоларни тоза, сақлаш осон код билан ечишни яхши кўраман.",
+      hobbies: "Дастурлаш билан банд бўлмаганимда, янги технологияларни ўрганиш, очиқ манбали лойиҳаларга ҳисса қўшиш ёки Python тилини ўрганиш билан шуғулланаман.",
+      whatDrivesMe: "Мени нима ҳаракатга келтиради",
+      cleanCode: "Тоза код тарафдори",
+      passionateDev: "Иштиёқли дастурчи",
+      coffeeEnthusiast: "Кофе ишқибози",
+      techStackTitle: "Мен ишлатиладиган технологиялар",
     },
     skills: {
       title: 'Кўникмалар',
@@ -387,6 +565,8 @@ export const translations: Record<Language, Translation> = {
       frontend: 'Frontend',
       styling: 'Стилизация',
       other: 'Бошқалар',
+      yearsOfExperience: 'Йиллик тажриба',
+      buildingModernApps: 'Замонавий веб-иловалар яратиш',
     },
     experience: {
       title: 'Иш тажрибаси',
@@ -401,6 +581,8 @@ export const translations: Record<Language, Translation> = {
         'TypeScript ва Tailwind CSS билан ишлаш',
         'Жамоа билан биргаликда лойиҳаларни муваффақиятли амалга ошириш',
       ],
+      journeyContinues: 'Йўл давом этмоқда',
+      journeyDescription: 'Ҳар доим ўрганаман, ўсаман ва ажойиб нарсалар яратаман 🚀',
     },
     projects: {
       title: 'Лойиҳалар',
@@ -408,6 +590,7 @@ export const translations: Record<Language, Translation> = {
       viewProject: 'Лойиҳани кўриш',
       viewCode: 'Кодни кўриш',
       comingSoon: 'Тез орада...',
+      moreProjectsComing: 'Кўпроқ ажойиб лойиҳалар тез орада 🚀',
     },
     contact: {
       title: 'Алоқа',
@@ -420,6 +603,44 @@ export const translations: Record<Language, Translation> = {
       success: 'Хабар муваффақиятли жўнатилди!',
       error: 'Хатолик юз берди. Илтимос қайтадан уриниб кўринг.',
       getInTouch: 'Мен билан боғланинг',
+      availableForWork: "Иш учун тайёрман",
+      acceptingProjects: "Ҳозирда янги лойиҳалар ва ҳамкорликлар қабул қиламан",
+      namePlaceholder: "Исмингиз",
+      emailPlaceholder: "сизнинг@email.com",
+      messagePlaceholder: "Лойиҳангиз ҳақида гапириб беринг...",
+      responseTime: "24 соат ичида жавоб бераман",
+      successMessage: "✅ Хабарингиз қабул қилинди! Тез орада жавоб бераман.",
+    },
+    auth: {
+      login: 'Кириш',
+      register: 'Рўйхатдан ўтиш',
+      email: 'Email',
+      password: 'Парол',
+      confirmPassword: 'Паролни тасдиқланг',
+      name: 'Исмингиз',
+      phone: 'Телефон',
+      loginButton: 'Кириш',
+      registerButton: 'Рўйхатдан ўтиш',
+      haveAccount: 'Аккаунтингиз борми?',
+      noAccount: 'Аккаунтингиз йўқми?',
+      loginSuccess: 'Муваффақиятли кирдингиз!',
+      registerSuccess: 'Рўйхатдан ўтдингиз!',
+      loginError: 'Email ёки парол хато',
+      registerError: 'Рўйхатдан ўтишда хатолик',
+    },
+    order: {
+      title: 'Буюртма бериш',
+      subtitle: 'Лойиҳангизни батафсил тасвирлаб беринг',
+      projectName: 'Лойиҳа номи',
+      projectType: 'Лойиҳа тури',
+      budget: 'Бюджет',
+      deadline: 'Тугаш муддати',
+      description: 'Батафсил тавсиф',
+      submit: 'Жўнатиш',
+      submitting: 'Жўнатилмоқда...',
+      success: 'Буюртмангиз қабул қилинди!',
+      error: 'Хатолик юз берди',
+      loginRequired: 'Буюртма бериш учун тизимга киринг',
     },
     footer: {
       rights: 'Барча ҳуқуқлар ҳимояланган',

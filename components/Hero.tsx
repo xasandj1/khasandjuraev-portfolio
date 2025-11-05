@@ -1,14 +1,46 @@
 'use client';
 
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Github, Linkedin, Mail, Send, Download } from 'lucide-react';
 import { useLanguage } from '@/lib/context';
 
 export default function Hero() {
   const { t } = useLanguage();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setMounted(true), 0);
+    return () => clearTimeout(timer);
+  }, []);
+
+  // Prevent hydration mismatch
+  if (!mounted) {
+    return (
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-200 dark:bg-[#0a0a0a]">
+        <div className="relative z-10 max-w-[1320px] mx-auto px-6 sm:px-8 lg:px-12 py-32">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-8">
+              <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/5 backdrop-blur-sm border border-white/10">
+                <div className="relative flex h-3 w-3">
+                  <span className="relative inline-flex rounded-full h-3 w-3 bg-gray-300"></span>
+                </div>
+              </div>
+              <div className="space-y-4">
+                <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight">
+                  <span className="block text-gray-900 dark:text-white">Khasan</span>
+                  <span className="block text-gray-900 dark:text-white">Djuraev</span>
+                </h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#0a0a0a]">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-200 dark:bg-[#0a0a0a]">
       {/* Animated Background Grid */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:72px_72px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,black,transparent)]" />
@@ -18,7 +50,7 @@ export default function Hero() {
       <div className="absolute top-1/4 -left-48 w-96 h-96 bg-white/5 rounded-full blur-[128px] animate-pulse" />
       <div className="absolute bottom-1/4 -right-48 w-96 h-96 bg-white/5 rounded-full blur-[128px] animate-pulse" style={{ animationDelay: '1s' }} />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+      <div className="relative z-10 max-w-[1320px] mx-auto px-6 sm:px-8 lg:px-12 py-32">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-8">
@@ -82,19 +114,19 @@ export default function Hero() {
               
               <a
                 href="#projects"
-                className="group inline-flex items-center gap-2 px-8 py-4 bg-white/5 text-white rounded-xl font-semibold border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300"
+                className="group inline-flex items-center gap-2 px-8 py-4 bg-white/5 dark:text-white text-gray-900 rounded-xl font-semibold border border-gray-300 dark:border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300"
               >
-                <span>View Projects</span>
+                <span>{t.hero.viewProjects}</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </a>
 
               <a
                 href="/cv.pdf"
-                download
-                className="group inline-flex items-center gap-2 px-8 py-4 bg-white/5 text-white rounded-xl font-semibold border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300"
+                download="Xasan_Djuraev_CV.pdf"
+                className="group inline-flex items-center gap-2 px-8 py-4 bg-white/5 dark:text-white text-gray-900 rounded-xl font-semibold border border-gray-300 dark:border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300"
               >
                 <Download className="w-4 h-4" />
-                <span>Download CV</span>
+                <span>{t.hero.downloadCV}</span>
               </a>
             </motion.div>
 
@@ -105,7 +137,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="flex items-center gap-2 pt-8"
             >
-              <span className="text-sm text-gray-500 mr-2">Follow me:</span>
+              <span className="text-sm text-gray-600 dark:text-gray-500 mr-2">{t.hero.followMe}</span>
               {[
                 { icon: Github, href: 'https://github.com/xasandj1', label: 'GitHub' },
                 { icon: Linkedin, href: 'https://linkedin.com/in/djuraev', label: 'LinkedIn' },
@@ -166,7 +198,7 @@ export default function Hero() {
               >
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-gray-300 rounded-full animate-pulse" />
-                  <span className="text-sm font-semibold text-white">Available for work</span>
+                  <span className="text-sm font-semibold text-white">{t.hero.availableForWork}</span>
                 </div>
               </motion.div>
 

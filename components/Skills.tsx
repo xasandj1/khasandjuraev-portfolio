@@ -47,12 +47,12 @@ export default function Skills() {
   ];
 
   return (
-    <section id="skills" className="relative py-32 px-4 sm:px-6 lg:px-8 bg-[#0a0a0a] overflow-hidden">
+    <section id="skills" className="relative py-32 px-4 sm:px-6 lg:px-8 bg-gray-100 dark:bg-[#0a0a0a] overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(59,130,246,0.1),transparent_50%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:64px_64px]" />
       
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10 max-w-[1320px] mx-auto">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -78,7 +78,7 @@ export default function Skills() {
         </motion.div>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
           {skillCategories.map((category, categoryIndex) => (
             <motion.div
               key={categoryIndex}
@@ -89,32 +89,32 @@ export default function Skills() {
               className="group relative"
             >
               {/* Gradient Glow */}
-              <div className={`absolute inset-0 bg-gradient-to-br ${category.color} rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+              <div className={`absolute inset-0 bg-gradient-to-br ${category.color} rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
               
               {/* Card */}
-              <div className="relative p-8 bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl hover:border-white/20 transition-all duration-300 h-full">
+              <div className="relative p-6 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl hover:border-white/20 transition-all duration-300 h-full">
                 {/* Header */}
-                <div className="flex items-center gap-4 mb-8">
-                  <div className="p-4 bg-white/5 rounded-2xl group-hover:scale-110 transition-transform duration-300">
-                    <category.icon className={`w-7 h-7 ${category.iconColor}`} />
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 bg-white/5 rounded-xl group-hover:scale-110 transition-transform duration-300">
+                    <category.icon className={`w-6 h-6 ${category.iconColor}`} />
                   </div>
-                  <h3 className="text-2xl font-bold text-white">{category.title}</h3>
+                  <h3 className="text-xl font-bold text-white">{category.title}</h3>
                 </div>
 
                 {/* Skills */}
-                <div className="space-y-6">
+                <div className="space-y-4">
                   {category.skills.map((skill, skillIndex) => (
                     <div key={skillIndex} className="group/skill">
-                      <div className="flex justify-between items-center mb-3">
+                      <div className="flex justify-between items-center mb-2">
                         <span className="text-sm font-medium text-gray-300 group-hover/skill:text-white transition-colors">
                           {skill.name}
                         </span>
-                        <span className="text-sm font-bold text-gray-500 group-hover/skill:text-gray-400 transition-colors">
+                        <span className="text-xs font-bold text-gray-500 group-hover/skill:text-gray-400 transition-colors">
                           {skill.level}%
                         </span>
                       </div>
                       {/* Progress Bar Container */}
-                      <div className="h-2 bg-white/5 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-white/5 rounded-full overflow-hidden">
                         <motion.div
                           initial={{ width: 0 }}
                           whileInView={{ width: `${skill.level}%` }}
@@ -143,22 +143,22 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="relative group max-w-2xl mx-auto"
+          className="relative group max-w-xl mx-auto"
         >
           {/* Subtle Border Glow */}
-          <div className="absolute inset-0 bg-gradient-to-r from-white/10 via-white/5 to-white/10 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
+          <div className="absolute inset-0 bg-gradient-to-r from-white/10 via-white/5 to-white/10 rounded-2xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
           
           {/* Card Content */}
-          <div className="relative p-12 bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/20 rounded-3xl text-center">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <TrendingUp className="w-8 h-8 text-gray-400" />
-              <div className="text-7xl font-bold bg-gradient-to-r from-white via-gray-300 to-gray-500 bg-clip-text text-transparent">
+          <div className="relative p-8 bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/20 rounded-2xl text-center">
+            <div className="flex items-center justify-center gap-3 mb-3">
+              <TrendingUp className="w-7 h-7 text-gray-400" />
+              <div className="text-5xl font-bold bg-gradient-to-r from-white via-gray-300 to-gray-500 bg-clip-text text-transparent">
                 3+
               </div>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">Years of Experience</h3>
-            <p className="text-gray-400">Building modern web applications</p>
-            <div className="mt-6 text-sm text-gray-500">
+            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">{t.skills.yearsOfExperience}</h3>
+            <p className="text-gray-600 dark:text-gray-400 text-sm">{t.skills.buildingModernApps}</p>
+            <div className="mt-4 text-xs text-gray-500">
               IT-Projects Company
             </div>
           </div>
